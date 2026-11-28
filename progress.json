@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:05:24.913Z",
+  "generated_at": "2026-11-28T18:52:05.166Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -597,6 +597,19 @@
       "last_pushed_at": "2026-11-28T18:05:24.249Z",
       "language": "python",
       "lines": 66
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-11-28T18:52:04.437Z",
+      "last_pushed_at": "2026-11-28T18:52:04.437Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
