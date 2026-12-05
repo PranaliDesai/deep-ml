@@ -18,8 +18,8 @@ def matrixmul(a: list[list[int | float]],
     C = np.zeros((m, p))
 
     for i in range(m):
-        for j in range(p):
-            for k in range(n):
-                C[i][j] += A[i][k] * B[k][j]
+        for j in range(n):
+            for k in range(p):
+                C[i][k] += A[i][j] * B[j][k]
 
     return C.tolist()
