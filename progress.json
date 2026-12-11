@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:43:49.784Z",
+  "generated_at": "2026-12-11T16:44:49.347Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -857,6 +857,19 @@
       "last_pushed_at": "2026-12-11T16:43:48.431Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:91": {
+      "kind": "problem",
+      "id": "91",
+      "title": "Calculate F1 Score from Predicted and True Labels",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/91",
+      "path": "problems/0091-calculate-f1-score-from-predicted-and-true-labels",
+      "first_solved_at": "2026-12-11T16:44:48.726Z",
+      "last_pushed_at": "2026-12-11T16:44:48.726Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
