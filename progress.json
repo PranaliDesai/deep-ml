@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:26:20.394Z",
+  "generated_at": "2026-12-16T18:36:30.200Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -234,9 +234,9 @@
       "url": "https://www.deep-ml.com/problems/205",
       "path": "problems/0205-entropy-cross-entropy",
       "first_solved_at": "2026-10-08T04:19:56.490Z",
-      "last_pushed_at": "2026-10-08T04:19:56.490Z",
+      "last_pushed_at": "2026-12-16T18:36:29.289Z",
       "language": "python",
-      "lines": 6
+      "lines": 14
     },
     "problem:940": {
       "kind": "problem",
