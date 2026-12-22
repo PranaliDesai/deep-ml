@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:58:39.641Z",
+  "generated_at": "2026-12-22T04:01:02.669Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -948,6 +948,19 @@
       "last_pushed_at": "2026-12-22T03:58:38.817Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:915": {
+      "kind": "problem",
+      "id": "915",
+      "title": "Implement Focal Loss",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/915",
+      "path": "problems/0915-implement-focal-loss",
+      "first_solved_at": "2026-12-22T04:01:02.072Z",
+      "last_pushed_at": "2026-12-22T04:01:02.072Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
