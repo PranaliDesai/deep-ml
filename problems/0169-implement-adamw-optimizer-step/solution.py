@@ -22,8 +22,6 @@ def adamw_update(w, g, m, v, t, lr, beta1, beta2, epsilon, weight_decay):
     v = beta2 * v + (1 - beta2) * g**2           # 2nd moment
     m_hat = m / (1 - beta1**t)                      # bias correction
     v_hat = v / (1 - beta2**t)
-    # parameter = parameter - learning_rate * m_hat / (np.sqrt(v_hat) + epsilon)
-
 
     # Decoupled weight decay (NEW)
     w = w - lr * weight_decay * w
