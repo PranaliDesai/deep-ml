@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:40:53.858Z",
+  "generated_at": "2026-12-26T03:27:52.954Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -1026,6 +1026,19 @@
       "last_pushed_at": "2026-12-25T18:40:53.149Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:887": {
+      "kind": "problem",
+      "id": "887",
+      "title": "Build an MLP with nn.Sequential",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/887",
+      "path": "problems/0887-build-an-mlp-with-nn-sequential",
+      "first_solved_at": "2026-12-26T03:27:52.207Z",
+      "last_pushed_at": "2026-12-26T03:27:52.207Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
