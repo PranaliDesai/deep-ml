@@ -23,6 +23,6 @@ def self_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor) -> torch.T
     # Your code here
     scores = Q @ K.transpose(-2, -1) / math.sqrt(Q.shape[-1])
 
-    weights = torch.softmax(scores, dim=-1)
+    weights = torch.softmax(scores, dim=1)
 
     return weights @ V
