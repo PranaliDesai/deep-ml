@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:32:30.775Z",
+  "generated_at": "2026-12-29T17:13:11.220Z",
   "items": {
     "problem:118": {
       "kind": "problem",
@@ -1052,6 +1052,19 @@
       "last_pushed_at": "2026-12-26T05:00:41.558Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:1346": {
+      "kind": "problem",
+      "id": "1346",
+      "title": "Causal and Padding Masks with scaled_dot_product_attention",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1346",
+      "path": "problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention",
+      "first_solved_at": "2026-12-29T17:13:10.447Z",
+      "last_pushed_at": "2026-12-29T17:13:10.447Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
