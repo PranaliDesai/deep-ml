@@ -15,8 +15,7 @@ def attention(q, k, v, key_padding_mask=None, causal=False):
         T_k = k.shape[-2]
 
         causal_mask = torch.ones(
-            T_q, T_k, dtype=torch.bool, device=q.device
-        ).tril()
+            T_q, T_k, dtype=torch.bool).tril()
 
         # 3. Combine masks
         if attn_mask is None:
