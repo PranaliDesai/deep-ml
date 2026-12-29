@@ -1,19 +1,20 @@
-import numpy as np
+import torch
+import math
 
-def compute_qkv(X: np.ndarray, W_q: np.ndarray, W_k: np.ndarray, W_v: np.ndarray):
+def compute_qkv(X: torch.Tensor, W_q: torch.Tensor, W_k: torch.Tensor, W_v: torch.Tensor):
     """
     Compute Query (Q), Key (K), and Value (V) matrices.
     """
-    return np.dot(X, W_q), np.dot(X, W_k), np.dot(X, W_v)
+    return torch.matmul(X, W_q), torch.matmul(X, W_k), torch.matmul(X, W_v)
 
-def masked_attention(Q: np.ndarray, K: np.ndarray, V: np.ndarray, mask: np.ndarray) -> np.ndarray:
+def masked_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, mask: torch.Tensor) -> torch.Tensor:
     """
     Compute masked self-attention.
     """
     # Your code here
-    d_k = Q.shape[-1]
-    scores = Q @ K.T / np.sqrt(d_k) + mask
-    row_max = np.max(scores, axis=1, keepdims=True)
-    exp_scores = np.exp(scores - row_max)
-    soft_max = exp_scores / np.sum(exp_scores, axis=1, keepdims=True)
-    return soft_max @ V 
+    scores = Q @ K.transpose(-2, -1) / math.sqrt(Q.shape[-1])
+    scores += mask
+
+    weights = torch.softmax(scores, dim=1)
+
+    return weights @ V
